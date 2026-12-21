@@ -1,0 +1,3 @@
+
+document.querySelectorAll('[data-label]').forEach(b=>b.addEventListener('click',()=>{const i=b.querySelector('img');document.getElementById('preview-img').src=i.src;document.getElementById('preview-img').alt=i.alt;document.getElementById('image-label').textContent=b.dataset.label;document.getElementById('enlarge').showModal();}));
+document.querySelectorAll('dialog').forEach(d=>{d.querySelector('.close').addEventListener('click',()=>d.close());d.addEventListener('click',e=>{if(e.target===d){const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close();}});});
