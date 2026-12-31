@@ -1,0 +1,169 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Privacy Policy | Pneuma Study Bible</title><link rel="icon" href="psb-logo.png"><link rel="stylesheet" href="style.css"></head><body><header class="header"><div class="wrap top"><a class="brand" href="index.html"><img src="psb-logo.png" alt="Pneuma Study Bible logo">Pneuma Study Bible</a><nav class="nav" aria-label="Main navigation"><a href="index.html#features">Features</a><a href="index.html#backups">Backup &amp; Privacy</a><a href="privacy.html">Privacy Policy</a><a href="mailto:pneumastudybible@gmail.com" class="contact">Contact</a></nav></div></header><main class="legal-page"><div class="wrap"><article class="legal-content">
+<section id="english" lang="en" dir="ltr" aria-labelledby="english-title">
+<h1 id="english-title">Privacy Policy</h1>
+<p class="meta">Effective Date: December 30, 2026</p>
+<nav class="policy-links" aria-label="Privacy policy languages" style="margin:0 0 22px"><a href="#english" >English</a><a href="#arabic" lang="ar">العربية</a></nav>
+<h2>1. Introduction</h2>
+<p>This Privacy Policy explains how Pneuma Study Bible handles your information. Pneuma Study Bible is a free, independent Bible study app, and we are committed to handling your data responsibly and transparently.</p>
+<p>No account is required to use the app's main Bible reading and study features. We do not sell your personal information, and we do not use advertising networks, behavioral analytics, or Firebase Analytics.</p>
+<h2>2. Local Personal Study Data</h2>
+<p>Your personal study data is stored locally on your device by default, including:</p>
+<ul>
+<li>My Notes (your personal verse study notes)</li>
+<li>Journal entries, folders, and embedded journal photos</li>
+<li>Bookmarks, folders, and categories</li>
+<li>Scripture highlights</li>
+<li>Reading history</li>
+<li>Reading plans and reading progress</li>
+<li>Quiz progress and results</li>
+<li>Achievements and badges</li>
+<li>App settings and preferences</li>
+<li>Local profile name</li>
+<li>Search history</li>
+</ul>
+<p>We do not operate a server that automatically collects or stores your personal Bible study content.</p>
+<h2>3. Optional Google Drive Backup &amp; Restore</h2>
+<p>Connecting your Google account is optional and managed in Settings → Backup &amp; Restore (or optionally during initial setup). Pneuma Study Bible lets you back up, restore, and selectively recover your study data using your own Google Drive account. The app requests Google's <code>drive.file</code> permission, which limits access to files the app creates or that you explicitly open for use with it. The permission is used to manage and restore your Bible study backups, not for advertising or unrelated purposes.</p>
+<p>App-managed backup archives include your journal folders, journal notes and embedded journal photos, My Notes (personal verse study notes), bookmarks (folders, categories, and saved items), Scripture highlights, reading history, reading plan progress, quiz results and progress, achievements, and supported app settings. They exclude search history, your local profile name, audio playback preferences, notification preferences and inbox items, downloaded Bible translation and audio asset files, and Google Drive authorization and installation-specific state. Android system backups are separate and may include eligible app preferences as described in Section 4.</p>
+<p>When you connect Google Drive, the app caches your Google display name, email address, and Drive permission ID locally on your device to display the connected account and verify backup folder ownership. Google handles authentication and authorization. Your OAuth access token is held in memory by the app. Your backup files are stored in your own Google Drive account and are subject to Google's applicable privacy practices.</p>
+<p>Backup files are organized in a folder named Pneuma Study Bible Backups in your Google Drive, with installation-specific device subfolders and a Manual Backups folder. Backup manifests and Drive file metadata store a random app-generated installation ID (separate from Firebase Installation ID), your device model, an optional editable device name, app version and build revision, backup creation date and type (manual or automatic), study item counts, content fingerprints and integrity checksums, and technical recovery-slot metadata such as the device time-zone offset, logical day and week, backup identifiers, and upload and staging state.</p>
+<p>Automatic Cloud Backup and New Backup Available alerts remain disabled until you voluntarily connect Google Drive, onboarding is complete, and initial cloud backup discovery is resolved. If existing cloud backups are discovered, you must resolve the Restore &amp; Merge or Keep Local Data choice; if no existing backups are found, discovery completes without requiring that choice. After these conditions are satisfied, previously unset Automatic Cloud Backup and New Backup Available preferences become enabled automatically, while any preference you previously disabled remains off. You can disable Automatic Cloud Backup at any time in Backup Settings, and you can manage New Backup Available alerts at any time in Backup Settings or Settings → Notifications.</p>
+<p>Automatic Cloud Backup maintains up to four managed automatic recovery slots per installation: Latest, Daily, Previous, and Weekly. The app never automatically deletes manual backups, backups from other devices or installations, or backups of unknown origin.</p>
+<p>When Google Drive is connected and New Backup Available alerts are enabled, the app performs read-only Google Drive metadata checks to detect newer verified backups from other devices. These checks do not automatically upload or download your study content. They may show an in-app indicator and, if Android notifications are allowed, a local notification. This is separate from Automatic Cloud Backup.</p>
+<p>A backup is restored—or selected deleted items are recovered through Recover Deleted Items—only after you review and confirm. Restoring merges supported backup data with your existing local data and does not provide live sync between devices.</p>
+<p>If you choose to share an exported backup file using your device's share feature, the recipient and sharing service may receive its contents.</p>
+<h2>4. Backup Security, Photo Metadata &amp; Android Auto Backup</h2>
+<p>Backups uploaded to Google Drive are transferred over HTTPS (encrypted in transit). However, backup archives (<code>.psbbackup</code>) are standard ZIP files containing JSON manifests and embedded journal images and are not end-to-end encrypted by Pneuma Study Bible before upload or local export; backups stored in Google Drive are protected by Google's server-side security and your Google account access controls.</p>
+<p>To protect your privacy, newly imported journal photos and journal photos included in newly exported local or Google Drive backups have EXIF, GPS location, camera, and embedded metadata stripped from the app's copies while preserving visual orientation and appearance. Your original photos outside the app are never modified. Previously created local or Google Drive backup files created before this protection may still contain original embedded photo metadata until replaced or deleted.</p>
+<p>The app preserves support for Android OS Auto Backup. If Android Auto Backup is enabled in your device settings, Android may automatically back up eligible local app data (such as local study databases, notes, journals, bookmarks, highlights, reading history, and app preferences, which may include search history and the local profile name) to your Google account under Android's system backup rules. Android system backups are separate from the app's own backup feature.</p>
+<p>Protect access to your device, your Google account, and exported backup files. No method of online storage or transfer can be guaranteed completely secure.</p>
+<h2>5. App Security (Firebase App Check &amp; Google Play Integrity)</h2>
+<p>Release builds automatically initialize Firebase App Check using Google Play Integrity to verify that requests for hosted study resources come from an authentic installation of Pneuma Study Bible and to protect hosted content from abuse.</p>
+<p>This process uses a Firebase Installation ID along with Google Play Integrity app and device attestation tokens and security metadata. App Check operates independently and is separate from optional push notifications.</p>
+<h2>6. Notifications &amp; Alerts</h2>
+<p>All notification preferences are managed in Settings → Notifications:</p>
+<ul>
+<li><strong>Local Daily Reminders:</strong> Verse of the Day, Continue Reading, Daily Bible Quiz, and Reading Plan reminders are scheduled and delivered locally on your device using Android WorkManager and do not require an account, server, or external push service.</li>
+<li><strong>New Backup Available Alerts:</strong> When connected to Google Drive and enabled, periodic read-only Google Drive metadata checks detect newer verified backups from another device and show an in-app indicator and, when Android notification permission is allowed, a local device alert.</li>
+<li><strong>App &amp; Content Updates (In-App Announcements &amp; Optional Push Alerts):</strong> Covers App Announcements, App Updates, New Translations, New Study Resources, and Scheduled Maintenance. For new installations, App &amp; Content Updates is enabled by default after onboarding and can be turned off at any time in Settings → Notifications.</li>
+</ul>
+<p>In-app announcement retrieval is separate from push notifications. When App &amp; Content Updates is enabled after onboarding, the app retrieves a read-only public announcement feed hosted on Google Firebase Storage into the in-app Notifications inbox. This announcement feed does not require Android notification permission or Firebase Cloud Messaging (FCM) push registration.</p>
+<p>Firebase Cloud Messaging (FCM) push delivery is activated only when onboarding is complete, App &amp; Content Updates is enabled, and Android notification permission is allowed. When active, push alerts are delivered in your selected App Language using an FCM registration token, Firebase Installation ID, your selected App Language, and language-scoped notification topics.</p>
+<p>Turning App &amp; Content Updates off stops both announcement feed retrieval and push delivery. Revoking Android notification permission disables push delivery but does not independently disable the permitted in-app announcement feed while App &amp; Content Updates remains enabled. Existing items already in your in-app Notifications inbox remain available until you delete or clear them.</p>
+<p>When the app detects that App &amp; Content Updates has been turned off or Android notification permission has been revoked, it disables FCM auto-initialization and attempts to unsubscribe from notification topics and delete the FCM registration token. Network-dependent cleanup may remain pending while offline, with retry handling when connectivity permits. The shared Firebase Installation ID used independently by Firebase App Check is preserved.</p>
+<p>We never send personal Bible study content (such as My Notes, journals, bookmarks, highlights, or reading history) to messaging services, and push tokens are never used for marketing, advertising, or behavioral profiling.</p>
+<h2>7. External Content &amp; Service Providers</h2>
+<p>Pneuma Study Bible uses the following external providers to deliver supported content and optional features:</p>
+<ul>
+<li><strong>Google Firebase Storage:</strong> hosted Bible translations, commentaries, lexicons, verse backgrounds, study resources, and public app announcements.</li>
+<li><strong>Google Cloud Functions:</strong> content delivery and backend support services.</li>
+<li><strong>API.Bible:</strong> online Scripture delivery for licensed translations such as NKJV and NASB 1995.</li>
+<li><strong>OpenFreeMap:</strong> Biblical Atlas map tiles.</li>
+<li><strong>Wikimedia Commons:</strong> historical and geographical Biblical Atlas site photographs.</li>
+<li><strong>Google:</strong> optional Google Drive authorization and storage, Google Play Integrity, Firebase App Check, and optional Firebase Cloud Messaging.</li>
+</ul>
+<p>These services may receive standard technical connection data, such as IP addresses and resource requests (including requested Bible translations and chapters). This data is used to deliver requested content, support app functionality, and protect services. We do not send your personal notes, journals, or bookmarks to content delivery services; these can leave your device through the backup or sharing features described above.</p>
+<p>Coordinates used in the Biblical Atlas represent historical Biblical locations only, not your GPS or device location. The app does not access your GPS or request runtime location permission for the Atlas.</p>
+<p>For further information on Google's handling of data, see the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and <a href="https://firebase.google.com/support/privacy/">Privacy and Security in Firebase</a>.</p>
+<h2>8. Data Retention &amp; Deletion</h2>
+<p>You remain in control of your data:</p>
+<ul>
+<li><strong>Local deletion:</strong> You can delete notes, journal entries and images, bookmarks, highlights, reading history, search history, and your local profile name inside the app. Clearing app data or uninstalling the app removes locally stored information on your device. Backup copies may remain separately and must be managed or deleted independently.</li>
+<li><strong>Disconnecting Google Drive:</strong> Disconnecting clears your local Google session and cached account details and stops scheduled backup operations, including backup-availability checks, but it does not delete existing cloud backup files in Google Drive and does not revoke the server-side Google OAuth grant.</li>
+<li><strong>Revoking Google account access:</strong> To revoke the server-side Google OAuth grant, remove Pneuma Study Bible in your Google Account third-party app access settings.</li>
+<li><strong>Deleting Google Drive backups:</strong> You can delete unwanted backup files individually at any time in Settings → Backup &amp; Restore (while connected) or directly in Google Drive. Manual backup files remain until you delete them; the app's automatic backup retention rules are described in Section 3.</li>
+<li><strong>Notification and FCM data:</strong> Turning off App &amp; Content Updates or revoking Android notification permission disables FCM auto-initialization and attempts to unsubscribe from notification topics and delete the FCM registration token (network-dependent cleanup may remain pending while offline, with retry handling when connectivity permits), while preserving the Firebase Installation ID used independently by Firebase App Check. Existing in-app inbox items remain available on your device until you delete or clear them.</li>
+<li><strong>Android system backups:</strong> Manage these separately through the backup settings and controls provided by Android and Google.</li>
+<li><strong>Service data:</strong> Technical connection, security, and notification data processed by service providers may be retained under their applicable service policies and configurations.</li>
+</ul>
+<p>Contact us at the address below with questions about retention or deletion of your information. Pneuma Study Bible does not require or provide a separate app user account.</p>
+<h2>9. External Links, Voluntary Donations &amp; Contact</h2>
+<p>External links (such as attribution pages, source links, and voluntary donation links) open outside the app in your browser and are governed by those third-party privacy policies.</p>
+<p>Voluntary donations are processed through Stripe's external payment page in your browser. The app includes no payment SDK and never collects, processes, or stores payment card or billing information.</p>
+<p>We may update this Privacy Policy when app features or privacy practices change, with the updated effective date displayed at the top of this page.</p>
+<p>For privacy questions, contact: <a href="mailto:pneumastudybible@gmail.com">pneumastudybible@gmail.com</a>.</p>
+</section>
+<section id="arabic" lang="ar" dir="rtl" aria-labelledby="arabic-title" style="margin-top:48px;padding-top:36px;border-top:1px solid var(--line);text-align:start">
+<h1 id="arabic-title" style="letter-spacing:normal">سياسة الخصوصية</h1>
+<p class="meta">تاريخ السريان: 30 ديسمبر 2026</p>
+<nav class="policy-links" aria-label="لغات سياسة الخصوصية" style="margin:0 0 22px"><a href="#english" lang="en" dir="ltr">English</a><a href="#arabic" >العربية</a></nav>
+<h2>1. المقدمة</h2>
+<p>توضح سياسة الخصوصية هذه كيفية تعامل تطبيق <bdi dir="ltr">Pneuma Study Bible</bdi> مع معلوماتك. يُعد تطبيق <bdi dir="ltr">Pneuma Study Bible</bdi> تطبيقًا مجانيًا ومستقلًا لدراسة الكتاب المقدس، ونلتزم بالتعامل مع بياناتك بمسؤولية وشفافية.</p>
+<p>لا يتطلب استخدام الميزات الأساسية لقراءة الكتاب المقدس ودراسته إنشاء حساب. نحن لا نبيع معلوماتك الشخصية، ولا نستخدم شبكات إعلانات أو أدوات للتحليل السلوكي أو <bdi dir="ltr">Firebase Analytics</bdi>.</p>
+<h2>2. بيانات الدراسة الشخصية المخزنة محليًا</h2>
+<p>تُخزّن بيانات دراستك الشخصية محليًا على جهازك بصورة افتراضية، وتشمل:</p>
+<ul>
+<li>ملاحظاتي (ملاحظاتك الشخصية على آيات الكتاب المقدس)</li>
+<li>تدوينات اليوميات ومجلداتها والصور المرفقة بها</li>
+<li>الإشارات المرجعية ومجلداتها وفئاتها</li>
+<li>التظليلات النصية للكتاب المقدس</li>
+<li>سجل القراءة</li>
+<li>خطط القراءة وتقدمها</li>
+<li>تقدم الاختبارات ونتائجها</li>
+<li>الإنجازات والشارات</li>
+<li>إعدادات التطبيق وتفضيلاته</li>
+<li>اسم الملف الشخصي المحلي</li>
+<li>سجل البحث</li>
+</ul>
+<p>نحن لا نشغّل خادمًا يجمع أو يخزّن تلقائيًا المحتوى الشخصي المتعلق بدراستك للكتاب المقدس.</p>
+<h2>3. النسخ الاحتياطي والاستعادة الاختياريان عبر <bdi dir="ltr">Google Drive</bdi></h2>
+<p>ربط حسابك على <bdi dir="ltr">Google</bdi> اختياري، ويمكن إدارته من الإعدادات ← النسخ الاحتياطي والاستعادة (أو اختياريًا أثناء الإعداد الأولي). يتيح لك التطبيق نسخ بيانات دراستك احتياطيًا واستعادتها واسترداد عناصر محددة منها باستخدام حسابك الخاص على <bdi dir="ltr">Google Drive</bdi>. يطلب التطبيق إذن <code dir="ltr">drive.file</code> من <bdi dir="ltr">Google</bdi>، الذي يحدّ الوصول إلى الملفات التي ينشئها التطبيق أو التي تختار فتحها معه صراحةً. يُستخدم هذا الإذن لإدارة نسخ بيانات الدراسة الاحتياطية واستعادتها، وليس للإعلانات أو لأغراض غير مرتبطة بذلك.</p>
+<p>تشمل أرشيفات النسخ الاحتياطي التي يديرها التطبيق تدوينات اليوميات ومجلداتها والصور المرفقة بها، وملاحظاتي (ملاحظاتك الشخصية على آيات الكتاب المقدس)، والإشارات المرجعية (المجلدات والفئات والعناصر المحفوظة)، والتظليلات، وسجل القراءة، وتقدم خطط القراءة، ونتائج الاختبارات وتقدمها، والإنجازات، وإعدادات التطبيق المدعومة. ولا تشمل سجل البحث أو اسم الملف الشخصي المحلي أو تفضيلات تشغيل الصوت أو تفضيلات الإشعارات وعناصر صندوق الإشعارات أو ملفات ترجمات الكتاب المقدس والملفات الصوتية التي تم تنزيلها أو بيانات تفويض <bdi dir="ltr">Google Drive</bdi> وحالة التثبيت الخاصة بالجهاز. أما النسخ الاحتياطي لنظام أندرويد فهو منفصل، وقد يشمل تفضيلات التطبيق المؤهلة للنسخ وفقًا للقسم 4.</p>
+<p>عند ربط حسابك على <bdi dir="ltr">Google Drive</bdi>، يحتفظ التطبيق محليًا على جهازك باسم العرض وعنوان البريد الإلكتروني ومعرّف إذن الوصول في <bdi dir="ltr">Drive</bdi> لعرض الحساب المتصل والتحقق من ملكية مجلد النسخ الاحتياطي. وتتولى <bdi dir="ltr">Google</bdi> المصادقة والتفويض. ويحتفظ التطبيق برمز الوصول الخاص بتفويض <bdi dir="ltr">OAuth</bdi> في الذاكرة فقط. وتُحفظ ملفات النسخ الاحتياطي في حسابك الخاص على <bdi dir="ltr">Google Drive</bdi> وتخضع لممارسات الخصوصية المعمول بها لدى <bdi dir="ltr">Google</bdi>.</p>
+<p>تُنظّم ملفات النسخ الاحتياطي داخل مجلد باسم <bdi dir="ltr">Pneuma Study Bible Backups</bdi> في حسابك على <bdi dir="ltr">Google Drive</bdi>، ضمن مجلدات فرعية للأجهزة خاصة بكل تثبيت ومجلد للنسخ الاحتياطية اليدوية (<bdi dir="ltr">Manual Backups</bdi>). وتحتوي بيانات النسخة الاحتياطية وخصائص الملف على معرّف تثبيت عشوائي ينشئه التطبيق (منفصل عن معرّف تثبيت <bdi dir="ltr">Firebase</bdi>)، وطراز الجهاز، واسم الجهاز الاختياري القابل للتعديل، وإصدار التطبيق ورقم المراجعة، وتاريخ إنشاء النسخة ونوعها (يدوية أو تلقائية)، وعدد عناصر الدراسة، وبصمات المحتوى وقيم التحقق من السلامة، وبيانات تقنية لخانات الاستعادة مثل فرق التوقيت المحلي للجهاز، واليوم والأسبوع المعتمدين للنسخ الاحتياطي، ومعرّفات النسخ وحالة الرفع والتهيئة.</p>
+<p>يظل «النسخ الاحتياطي السحابي التلقائي» وتنبيهات «توفر نسخة احتياطية جديدة» معطلين حتى تربط <bdi dir="ltr">Google Drive</bdi> طوعًا، وتكمل الإعداد الأولي، ويُحسم فحص النسخ الاحتياطية السحابية الأولي. فإذا تم العثور على نسخ احتياطية سحابية حالية، يجب عليك حسم اختيار «الاستعادة والدمج» أو «الاحتفاظ بالبيانات المحلية»؛ أما إذا لم يُعثر على نسخ احتياطية حالية، فيكتمل الفحص دون الحاجة إلى هذا الاختيار. وبعد استيفاء هذه الشروط، يتم تفعيل تفضيلات «النسخ الاحتياطي السحابي التلقائي» و«توفر نسخة احتياطية جديدة» غير المضبوطة مسبقًا تلقائيًا، بينما يظل أي تفضيل أوقفته مسبقًا معطلًا. يمكنك إيقاف «النسخ الاحتياطي السحابي التلقائي» في أي وقت من إعدادات النسخ الاحتياطي، وإدارة تنبيهات «توفر نسخة احتياطية جديدة» في أي وقت من إعدادات النسخ الاحتياطي أو الإعدادات ← الإشعارات.</p>
+<p>يدير النسخ الاحتياطي السحابي التلقائي ما يصل إلى أربع خانات استعادة تلقائية لكل عملية تثبيت: الأحدث واليومية والسابقة والأسبوعية. ولا يحذف التطبيق تلقائيًا النسخ الاحتياطية اليدوية أو نسخ الأجهزة أو التثبيتات الأخرى أو النسخ مجهولة المصدر.</p>
+<p>عند اتصال <bdi dir="ltr">Google Drive</bdi> وتفعيل تنبيهات توفر نسخة احتياطية جديدة، يجري التطبيق عمليات تحقق للقراءة فقط من البيانات الوصفية للملفات على <bdi dir="ltr">Google Drive</bdi> لاكتشاف نسخ احتياطية أحدث تم التحقق منها من أجهزة أخرى. ولا تؤدي هذه العمليات إلى رفع محتوى دراستك أو تنزيله تلقائيًا. وقد يظهر مؤشر داخل التطبيق، وإشعار محلي إذا كانت إشعارات أندرويد مسموحًا بها. وهذا مستقل عن النسخ الاحتياطي السحابي التلقائي.</p>
+<p>لا تتم استعادة أي نسخة احتياطية — أو استرداد عناصر محذوفة محددة عبر ميزة «استرداد العناصر المحذوفة» — إلا بعد مراجعتك وتأكيدك الصريح. وتدمج الاستعادة البيانات المدعومة مع بياناتك المحلية دون مزامنة مباشرة مستمرة بين الأجهزة.</p>
+<p>إذا اخترت مشاركة ملف نسخة احتياطية مُصدَّر باستخدام ميزة المشاركة على جهازك، فقد يتلقى المستلم وخدمة المشاركة محتويات الملف.</p>
+<h2>4. أمان النسخ الاحتياطي وبيانات الصور والنسخ الاحتياطي التلقائي لنظام أندرويد</h2>
+<p>تُنقل ملفات النسخ الاحتياطي المرفوعة إلى <bdi dir="ltr">Google Drive</bdi> عبر اتصال مشفّر ببروتوكول <bdi dir="ltr">HTTPS</bdi>. ومع ذلك، فإن ملفات النسخ الاحتياطي (<code dir="ltr">.psbbackup</code>) هي أرشيفات <bdi dir="ltr">ZIP</bdi> قياسية تحتوي على بيانات <bdi dir="ltr">JSON</bdi> وصور اليوميات المرفقة، ولا يقوم التطبيق بتشفيرها تشفيرًا تامًا بين الطرفين قبل الرفع أو التصدير المحلي. وتخضع الملفات المخزنة على <bdi dir="ltr">Google Drive</bdi> لحماية خوادم <bdi dir="ltr">Google</bdi> وضوابط أمان حسابك.</p>
+<p>لحماية خصوصيتك، يقوم التطبيق بإزالة البيانات الوصفية المضمنة مثل بيانات <bdi dir="ltr">EXIF</bdi> وموقع <bdi dir="ltr">GPS</bdi> ومعلومات الكاميرا من نسخ التطبيق للصور الجديدة التي تستوردها إلى اليوميات، وكذلك من صور اليوميات المضمنة في النسخ الاحتياطية الجديدة المحلية أو المرفوعة إلى <bdi dir="ltr">Google Drive</bdi>، مع الحفاظ على اتجاه الصورة ومظهرها البصري ودون تعديل صورك الأصلية المحفوظة خارج التطبيق. وقد تظل ملفات النسخ الاحتياطي التي أُنشئت قبل هذه الحماية محتوية على البيانات الوصفية الأصلية للصور حتى يتم استبدالها أو حذفها.</p>
+<p>يُبقي التطبيق على دعم النسخ الاحتياطي التلقائي لنظام أندرويد. إذا كان النسخ الاحتياطي التلقائي لنظام أندرويد مفعّلًا في إعدادات جهازك، فقد يقوم النظام تلقائيًا بنسخ بيانات التطبيق المحلية المؤهلة (مثل قواعد بيانات الدراسة والملاحظات واليوميات والإشارات المرجعية والتظليلات وسجل القراءة والتفضيلات المحلية التي قد تشمل سجل البحث واسم الملف الشخصي المحلي) إلى حسابك على <bdi dir="ltr">Google</bdi> وفق إعدادات النظام وقواعده. وهذا النسخ الاحتياطي منفصل عن ميزة النسخ الاحتياطي الخاصة بالتطبيق.</p>
+<p>احرص على حماية الوصول إلى جهازك وحسابك على <bdi dir="ltr">Google</bdi> وملفات النسخ الاحتياطي المُصدَّرة. لا يمكن ضمان الأمان الكامل لأي طريقة من طرق التخزين أو النقل عبر الإنترنت.</p>
+<h2>5. أمان التطبيق (<bdi dir="ltr">Firebase App Check</bdi> و<bdi dir="ltr">Google Play Integrity</bdi>)</h2>
+<p>تُفعّل إصدارات التطبيق المنشورة خدمة <bdi dir="ltr">Firebase App Check</bdi> تلقائيًا باستخدام <bdi dir="ltr">Google Play Integrity</bdi> للتحقق من أن طلبات المحتوى صادرة من نسخة أصلية من التطبيق ولحماية موارد الدراسة المستضافة من إساءة الاستخدام.</p>
+<p>تستخدم هذه الآلية معرّف تثبيت <bdi dir="ltr">Firebase</bdi> ورموز التحقق وبيانات سلامة التطبيق والجهاز الصادرة عبر <bdi dir="ltr">Google Play Integrity</bdi>. وتعمل هذه الحماية بصورة مستقلة ومنفصلة عن الإشعارات الاختيارية.</p>
+<h2>6. الإشعارات والتنبيهات</h2>
+<p>تُدار جميع تفضيلات الإشعارات من الإعدادات ← الإشعارات:</p>
+<ul>
+<li><strong>التذكيرات اليومية المحلية:</strong> تُجدول تذكيرات آية اليوم، ومتابعة القراءة، واختبار الكتاب المقدس اليومي، وخطط القراءة وتُسلّم محليًا على جهازك باستخدام <bdi dir="ltr">WorkManager</bdi> في نظام أندرويد دون الحاجة إلى حساب أو خادم أو خدمة دفع خارجية.</li>
+<li><strong>تنبيهات توفر نسخة احتياطية جديدة:</strong> عند الاتصال بحساب <bdi dir="ltr">Google Drive</bdi> وتفعيلها، تُجرى فحوصات دورية للقراءة فقط للبيانات الوصفية للنسخ الاحتياطية على <bdi dir="ltr">Google Drive</bdi> لاكتشاف النسخ الأحدث الموثّقة من جهاز آخر، وتعرض مؤشرًا داخل التطبيق وإشعارًا محليًا على الجهاز عند السماح بإذن إشعارات أندرويد.</li>
+<li><strong>تحديثات التطبيق والمحتوى (الإعلانات داخل التطبيق وإشعارات الدفع الاختيارية):</strong> تشمل إعلانات التطبيق وتحديثاته والترجمات الجديدة والموارد الدراسية الجديدة والصيانة المجدولة. وتكون «تحديثات التطبيق والمحتوى» مفعّلة افتراضيًا للتثبيتات الجديدة بعد إكمال الإعداد الأولي، ويمكن إيقافها في أي وقت من الإعدادات ← الإشعارات.</li>
+</ul>
+<p>استرداد الإعلانات داخل التطبيق منفصل عن إشعارات الدفع. فعند تفعيل «تحديثات التطبيق والمحتوى» بعد إكمال الإعداد الأولي، يسترد التطبيق موجز إعلانات عامًا للقراءة فقط مستضافًا على <bdi dir="ltr">Google Firebase Storage</bdi> لعرضه داخل صندوق الإشعارات بالتطبيق. ولا يتطلب هذا الموجز إذن إشعارات أندرويد ولا التسجيل في إشعارات الدفع عبر <bdi dir="ltr">Firebase Cloud Messaging (FCM)</bdi>.</p>
+<p>يُفعّل تسليم إشعارات الدفع عبر <bdi dir="ltr">Firebase Cloud Messaging (FCM)</bdi> فقط عندما يكتمل الإعداد الأولي، وتكون «تحديثات التطبيق والمحتوى» مفعّلة، ويكون إذن إشعارات أندرويد مسموحًا به. وعند تفعيلها، تُسلّم التنبيهات بلغة التطبيق المختارة باستخدام رمز تسجيل <bdi dir="ltr">FCM</bdi> ومعرّف تثبيت <bdi dir="ltr">Firebase</bdi> ولغة التطبيق المختارة وموضوعات الإشعارات المرتبطة باللغة.</p>
+<p>يؤدي إيقاف «تحديثات التطبيق والمحتوى» إلى إيقاف كل من استرداد موجز الإعلانات وتسليم إشعارات الدفع. أما إلغاء إذن إشعارات أندرويد فيعطّل تسليم إشعارات الدفع لكنه لا يعطّل بصورة مستقلة موجز الإعلانات المسموح به داخل التطبيق طالما بقيت «تحديثات التطبيق والمحتوى» مفعّلة. وتظل العناصر الموجودة مسبقًا في صندوق الإشعارات داخل التطبيق متاحة حتى تحذفها أو تمسحها.</p>
+<p>عندما يكتشف التطبيق إيقاف «تحديثات التطبيق والمحتوى» أو إلغاء إذن إشعارات أندرويد، فإنه يعطّل التهيئة التلقائية لخدمة <bdi dir="ltr">FCM</bdi> ويحاول إلغاء الاشتراك في موضوعات الإشعارات وحذف رمز تسجيل <bdi dir="ltr">FCM</bdi>. وقد تبقى إجراءات التنظيف المعتمدة على الشبكة معلّقة أثناء عدم الاتصال، مع إعادة المحاولة عند توفر الاتصال. ويُحتفظ بمعرّف تثبيت <bdi dir="ltr">Firebase</bdi> المشترك المستخدم بصورة مستقلة بواسطة <bdi dir="ltr">Firebase App Check</bdi>.</p>
+<p>لا نرسل أي محتوى شخصي من دراستك (مثل ملاحظاتي أو اليوميات أو الإشارات المرجعية أو التظليلات أو سجل القراءة) إلى خدمات المراسلة، ولا نستخدم رموز الإشعارات للتسويق أو الإعلانات أو التحليل السلوكي.</p>
+<h2>7. مزوّدو المحتوى والخدمات الخارجية</h2>
+<p>يعتمد تطبيق <bdi dir="ltr">Pneuma Study Bible</bdi> على مزوّدين خارجيين لتوفير المحتوى والخدمات المدعومة:</p>
+<ul>
+<li><strong><bdi dir="ltr">Google Firebase Storage</bdi>:</strong> لاستضافة ترجمات الكتاب المقدس والتفاسير والمعاجم وخلفيات الآيات وموارد الدراسة وإعلانات التطبيق العامة.</li>
+<li><strong><bdi dir="ltr">Google Cloud Functions</bdi>:</strong> لدعم تسليم محتوى التطبيق والخدمات المساندة.</li>
+<li><strong><bdi dir="ltr">API.Bible</bdi>:</strong> لتوفير نصوص ترجمات الكتاب المقدس المرخّصة عبر الإنترنت مثل <bdi dir="ltr">NKJV</bdi> و<bdi dir="ltr">NASB 1995</bdi>.</li>
+<li><strong><bdi dir="ltr">OpenFreeMap</bdi>:</strong> لتوفير خرائط الأطلس الكتابي.</li>
+<li><strong><bdi dir="ltr">Wikimedia Commons</bdi>:</strong> لتوفير الصور التاريخية والجغرافية لمواقع الأطلس الكتابي.</li>
+<li><strong><bdi dir="ltr">Google</bdi>:</strong> لخدمات تفويض وتخزين <bdi dir="ltr">Google Drive</bdi> الاختيارية و<bdi dir="ltr">Google Play Integrity</bdi> و<bdi dir="ltr">Firebase App Check</bdi> و<bdi dir="ltr">Firebase Cloud Messaging</bdi> الاختيارية.</li>
+</ul>
+<p>قد تتلقى هذه الخدمات معلومات اتصال تقنية قياسية، مثل عنوان بروتوكول الإنترنت (<bdi dir="ltr">IP</bdi>) وطلبات الموارد (بما في ذلك ترجمات الكتاب المقدس والأصحاحات المطلوبة). وتُستخدم هذه البيانات لتوفير المحتوى المطلوب ودعم وظائف التطبيق وحماية الخدمات. ولا نرسل ملاحظاتك أو يومياتك أو إشاراتك المرجعية إلى خدمات تسليم المحتوى؛ وقد تُنقل هذه البيانات خارج جهازك من خلال ميزات النسخ الاحتياطي أو المشاركة الموضّحة أعلاه.</p>
+<p>تمثّل الإحداثيات المستخدمة في الأطلس الكتابي مواقع كتابية وتاريخية فحسب، ولا تمثّل موقعك أو موقع جهازك. لا يصل التطبيق إلى بيانات <bdi dir="ltr">GPS</bdi> الخاصة بك ولا يطلب إذن الموقع أثناء التشغيل لاستخدام الأطلس.</p>
+<p>للمزيد من المعلومات حول تعامل <bdi dir="ltr">Google</bdi> مع البيانات، راجع <a href="https://policies.google.com/privacy">سياسة خصوصية Google</a> و<a href="https://firebase.google.com/support/privacy/">الخصوصية والأمان في Firebase</a>.</p>
+<h2>8. الاحتفاظ بالبيانات وحذفها</h2>
+<p>تحتفظ بالتحكم الكامل في بياناتك:</p>
+<ul>
+<li><strong>الحذف المحلي:</strong> يمكنك حذف ملاحظاتك وتدويناتك وصورها وإشاراتك المرجعية وتظليلاتك وسجل القراءة وسجل البحث واسم الملف الشخصي المحلي من داخل التطبيق، كما يؤدي مسح بيانات التطبيق أو إلغاء تثبيته إلى إزالة البيانات المخزنة محليًا على جهازك. وقد تبقى نسخ احتياطية منفصلة يجب إدارتها أو حذفها بصورة مستقلة.</li>
+<li><strong>قطع الاتصال بحساب <bdi dir="ltr">Google Drive</bdi>:</strong> يؤدي قطع الاتصال إلى مسح الجلسة المحلية وبيانات الحساب المخزنة محليًا وإيقاف عمليات النسخ الاحتياطي المجدولة، بما فيها فحوصات توفر النسخ الاحتياطية الجديدة، لكنه لا يحذف ملفات النسخ الاحتياطي السحابية الموجودة في <bdi dir="ltr">Google Drive</bdi> ولا يلغي تفويض <bdi dir="ltr">Google OAuth</bdi> من جهة الخادم.</li>
+<li><strong>إلغاء صلاحية وصول حساب <bdi dir="ltr">Google</bdi>:</strong> لإلغاء تفويض <bdi dir="ltr">Google OAuth</bdi> من جهة الخادم، أزل تطبيق <bdi dir="ltr">Pneuma Study Bible</bdi> من إعدادات التطبيقات التابعة لجهات خارجية في حسابك على <bdi dir="ltr">Google</bdi>.</li>
+<li><strong>حذف النسخ الاحتياطية على <bdi dir="ltr">Google Drive</bdi>:</strong> يمكنك حذف ملفات النسخ الاحتياطي غير المرغوب فيها على حدة في أي وقت من الإعدادات ← النسخ الاحتياطي والاستعادة (أثناء الاتصال) أو مباشرةً من داخل <bdi dir="ltr">Google Drive</bdi>. وتبقى النسخ اليدوية حتى تحذفها، وترد قواعد الاحتفاظ بالنسخ التلقائية الخاصة بالتطبيق في القسم 3.</li>
+<li><strong>بيانات الإشعارات وخدمة <bdi dir="ltr">FCM</bdi>:</strong> يؤدي إيقاف «تحديثات التطبيق والمحتوى» أو إلغاء إذن إشعارات أندرويد إلى تعطيل التهيئة التلقائية لخدمة <bdi dir="ltr">FCM</bdi> ومحاولة إلغاء الاشتراك في موضوعات الإشعارات وحذف رمز تسجيل <bdi dir="ltr">FCM</bdi> (قد تبقى إجراءات التنظيف المعتمدة على الشبكة معلّقة أثناء عدم الاتصال مع إعادة المحاولة عند توفر الاتصال)، مع الحفاظ على معرّف تثبيت <bdi dir="ltr">Firebase</bdi> المستخدم بصورة مستقلة بواسطة <bdi dir="ltr">Firebase App Check</bdi>. وتظل عناصر صندوق الإشعارات داخل التطبيق متاحة على جهازك حتى تحذفها أو تمسحها.</li>
+<li><strong>النسخ الاحتياطي لنظام أندرويد:</strong> يمكن إدارته بصورة منفصلة عبر إعدادات النسخ الاحتياطي وعناصر التحكم التي يوفرها أندرويد و<bdi dir="ltr">Google</bdi>.</li>
+<li><strong>بيانات الخدمات:</strong> قد يحتفظ مزوّدو الخدمات ببيانات الاتصال التقنية والأمان والإشعارات التي يعالجونها وفق سياسات الخدمات وإعداداتها المعمول بها.</li>
+</ul>
+<p>للاستفسارات حول الاحتفاظ ببياناتك أو حذفها، تواصل معنا عبر العنوان أدناه. لا يتطلب تطبيق <bdi dir="ltr">Pneuma Study Bible</bdi> إنشاء حساب مستخدم مستقل خاص به ولا يوفر هذا النوع من الحسابات.</p>
+<h2>9. الروابط الخارجية والتبرعات الطوعية والتواصل</h2>
+<p>تُفتح الروابط الخارجية (مثل روابط المصادر والتراخيص ورابط التبرع الطوعي) خارج التطبيق في متصفحك، وتخضع لسياسات الخصوصية الخاصة بتلك المواقع.</p>
+<p>تُعالج التبرعات الطوعية عبر صفحة الدفع الخارجية التابعة لخدمة <bdi dir="ltr">Stripe</bdi> في متصفحك. ولا يتضمن التطبيق أي حزمة برمجية للدفع، ولا يجمع أو يعالج أو يخزّن أي بيانات لبطاقات الدفع أو الفوترة.</p>
+<p>قد نحدّث سياسة الخصوصية هذه عند تغيير ميزات التطبيق أو ممارسات الخصوصية، مع تحديث تاريخ السريان الظاهر أعلى الصفحة.</p>
+<p>للاستفسارات المتعلقة بالخصوصية، يرجى التواصل عبر: <a href="mailto:pneumastudybible@gmail.com" dir="ltr" style="overflow-wrap:anywhere">pneumastudybible@gmail.com</a>.</p>
+</section></article></div></main><footer class="footer"><div class="wrap foot"><div><div class="brand">Pneuma Study Bible</div><p class="copyright">© 2026 Pneuma Study Bible</p></div><div class="foot-links"><a href="index.html">Home</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="mailto:pneumastudybible@gmail.com">Contact</a></div></div></footer></body></html>
